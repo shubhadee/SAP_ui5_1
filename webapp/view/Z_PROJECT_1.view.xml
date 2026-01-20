@@ -1,0 +1,11 @@
+<mvc:View controllerName="project1.controller.Z_PROJECT_1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+        <VBox id="_IDGenVBox" class="sapUiSmallMargin">
+            <Text id="_IDGenText" text="Enter Name"/>
+            <Input id="_IDGenInput1" placeholder="Type here"/>
+            <Button id="_IDGenButton" text="Submit"/>
+        </VBox>
+    </Page>
+</mvc:View>
